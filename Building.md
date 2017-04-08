@@ -5,7 +5,6 @@
 
 ```
 npm install -g jspm
-npm install -g eslint
 npm install -g gulp
 ```
 
