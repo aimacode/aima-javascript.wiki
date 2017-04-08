@@ -1,7 +1,3 @@
-# Contribution Page
-
-## How to Contribute
-
 Thanks for considering contributing to `aima-javascript`! We are building *visualizations* of the concepts, problems, and solutions described in AIMA. Whether you are an aspiring [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) student, or an independent contributor, here is a guide to how you can help:
 
 - First, read and understand the code to get a feel for how the existing visualizations have been implemented.
