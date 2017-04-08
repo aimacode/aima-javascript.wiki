@@ -3,6 +3,7 @@ Thanks for considering contributing to `aima-javascript`! We are building *visua
 - First, read and understand the code to get a feel for how the existing visualizations have been implemented.
 - Pick a chapter from the list below that's not already being worked on, and state your intent to work on it the [Division of work](https://github.com/aimacode/aima-javascript/issues/27) thread.
 - Alternatively, look at the [issues](https://github.com/aimacode/aima-javascript/issues) and pick one to work on.
+- Read the [Building](./Building) page for instructions on how to build and test your changes.
 - Please squash all commits into a single commit.
 
 ## Index of Chapters
