@@ -1,6 +1,6 @@
 Welcome to the aima-javascript wiki!
 
-1. [How to contribute](./Contribution)
+1. [How to contribute](./How-to-Contribute)
 1. [Current list of chapters being worked on](https://github.com/aimacode/aima-javascript/issues/27)
 1. TO BE WRITTEN - how to structure visualization code
 
