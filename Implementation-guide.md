@@ -8,8 +8,6 @@ Each chapter will have a page (index.html) with the visualizations. Some chapter
 6. Ideally the initial diagram state would be informative so that interaction is not required.
 7. Make *time* a state and then you can rewind, pause, etc. Not always feasible but worth considering. Make the timer external to the drawing logic. Have the timer change the state and invoke redraw. This is trickier when the problem state has an unknown number of steps (you might run it once to count steps, or record the state at each step into a trace object.)
 
-d3, two, p5, three, react, vue, jquery, or other libraries can be used. Amit's experience, having used most of these, is that a library that provides access to svg directly (d3, react, vue, jquery) will require more effort but will also allow for nicer visualizations than libraries that abstract away the svg layer (two, p5).
+d3, two, p5, three, jquery, or other libraries can be used. Amit's experience, having used most of these, is that a library that provides access to svg directly (d3, jquery) will require more effort but will also allow for nicer visualizations than libraries that abstract away the svg layer (two, p5).
 
-The "push" style libraries (d3, jquery, two) use javascript code to *push* updates into visual element on the page. For these, we annotate the output structure (typically svg) with the places where updates to be pushed. A diagram object is useful for storing these places. For example in a visualization with two circles and a line between them, the diagram object will contain three fields, one for each element on the page that we're going to update.
-
-The "pull" style libraries (react, vue) describe the output visual elements and *pull* data from underlying data. A diagram component object is useful for storing that data as well as computed data. For example in a visualization with two circles and their midpoint, the diagram object will contain the locations of the two circles and a method to calculate the midpoint.
+If you do not have a preference of which library to use, use either two.js+jquery or d3.js.
