@@ -10,6 +10,7 @@ Each chapter will have a page (index.html) with the visualizations. Some chapter
 
 ## Code
 
+1. The focus is on making good visualizations. We are not building production-quality implementations of the AI algorithms. Code duplication is ok. We do not need algorithm or data structure abstractions other than what's needed for the visualizations.
 1. It's useful to think of the visualization as a *pure function* from the algorithm state *and* parameters to the svg. Think about what parameters you want to be able to change. Let the control over them (mouse clicks, sliders, drag & drop, animation, etc.) be *outside* the visualization function. Not all visualizations can work this way.
 1. It is useful to have a “diagram” object that stores the pieces of the visualization, e.g. a label, the visualization, etc. These are references to the two.js, d3.js, etc. objects. For d3.js store the group that has data() not the individual dom nodes, because you will use data(), enter(), exit() to update the nodes. For some problems the visualization structure will be tied to the algorithm input and for others the algorithm input will only be available at redraw time.
 1. The render function should read the algorithm state and set the properties of the diagram object. In d3.js use data() for repeated elements. For changed state, including adding/removing event handlers, use d3's enter() and exit(). In two.js you'll have to track these yourself and use jquery to add/remove event handlers.
