@@ -18,6 +18,7 @@ Each chapter will have a page (index.html) with the visualizations. Some chapter
 1. For some algorithms you can make *time* a property of the diagram object. An animation can be implemented as a `setInterval` timer outside the diagram or render function. It will modify the time value, and then call the render function. More advanced: a pause/play button to start or stop this timer. Even more advanced: a slider that directly lets the reader control the time property, so that they can rewind, pause, etc. Not all algorithms can be implemented this way.
 1. For algorithms that run to completion and don't take too long, it is easier to record a *trace* of the algorithm. Run the algorithm once, record the steps, then use the animation/slider to see all the steps.
 1. Prefer `hsl(hue, saturation, lightness)` for colors instead of `rgb(r, g, b)` or `#rrggbb` or `#rgb`. A good set of medium colors is `hsl(hue, 50%, 50%)` where 0 ≤ hue < 360. With hsl you can pick related colors (darker, brighter, grayer, bolder) more easily than with rgb.
+1. Normally we draw shapes with the top left being 0,0, or we draw them directly at the location desired. It's sometimes easier to draw shapes that are centered on 0,0. You can then use the `transform` attribute/style to move the shape. If you set `transform="translate(x,y)"` then the shape will be centered at x,y.
 
 ## Libraries
 
