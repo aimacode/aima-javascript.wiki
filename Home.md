@@ -8,9 +8,10 @@ Welcome to the aima-javascript wiki!
 
 - Each chapter has a directory, e.g. `2-Intelligent-Agents/`
 - Each directory has one `index.html` page that loads:
+  - jquery (needed for bootstrap, so you can also use this from your code)
   - `../main.js` for global scripts
-  - `../header.html` for the shared page header
-  - jquery, two.js, etc. libraries needed for the visualizations in that chapter
+  - `../styles.css` for global styles
+  - the visualization libraries for that chapter (two.js, d3.js, etc.)
   - algorithms implemented for that chapter, in files named `xyz.js`
   - visualizations implemented for that chapter, in files named `c_xyz.js`
 
