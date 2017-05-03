@@ -6,7 +6,7 @@ Thanks for considering contributing to `aima-javascript`! We are building *visua
 - Read the [Building](./Building) page for instructions on how to build and test your changes.
 - Please squash all commits into a single commit.
 
-Feel free to contact me (Amit Patel) (@redblobgames) at redblobgames@gmail.com if you have any questions.
+Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any questions.
 
 ## Index of Chapters
 
