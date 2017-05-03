@@ -26,7 +26,7 @@ Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any q
 | [12-Knowledge-Representation](http://aimacode.github.io/aima-javascript/12-Knowledge-Representation)                           | Not implemented                                                      |
 | [13-Quantifying-Uncertainity](http://aimacode.github.io/aima-javascript/13-Quantifying-Uncertainity)                           | Not implemented                                                      |
 | [14-Probabilistic-Reasoning](http://aimacode.github.io/aima-javascript/14-Probabilistic-Reasoning)                             | Not implemented                                                      |
-| [15-Probabilistic-Reasoning-Over-Time](http://aimacode.github.io/aima-javascript/15-Probabilistic-Reasoning-Over-Time)         | [In Progress](https://github.com/aimacode/aima-javascript/issues/59) |
+| [15-Probabilistic-Reasoning-Over-Time](http://aimacode.github.io/aima-javascript/15-Probabilistic-Reasoning-Over-Time)         | [Not implemented](https://github.com/aimacode/aima-javascript/issues/59) |
 | [16-Making-Simple-Decisions](http://aimacode.github.io/aima-javascript/16-Making-Simple-Decisions)                             | Not implemented                                                      |
 | [17-Making-Complex-Decisions](http://aimacode.github.io/aima-javascript/17-Making-Complex-Decisions)                           | Not implemented                                                      |
 | [18-Learning-From-Examples](http://aimacode.github.io/aima-javascript/18-Learning-From-Examples)                               | [In Progress](https://github.com/aimacode/aima-javascript/issues/60) |
