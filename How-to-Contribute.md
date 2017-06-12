@@ -13,8 +13,8 @@ Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any q
 | Chapter                                                                                                                        | Status                                                               |
 | :----------------------------------------------------------------------------------:                                           | :-------------------------:                                          |
 | [1-Introduction](http://aimacode.github.io/aima-javascript/1-Introduction/)                                                    |                                                                      |
-| [2-Intelligent-Agents](http://aimacode.github.io/aima-javascript/2-Intelligent-Agents)                                         | [In Progress](https://github.com/aimacode/aima-javascript/issues/77) |
-| [3-Solving-Problems-By-Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching)                   | [In Progress](https://github.com/aimacode/aima-javascript/issues/57) |
+| [2-Intelligent-Agents](http://aimacode.github.io/aima-javascript/2-Intelligent-Agents)                                         | [Not implemented](https://github.com/aimacode/aima-javascript/issues/77) |
+| [3-Solving-Problems-By-Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching)                   | [Complete](https://github.com/aimacode/aima-javascript/issues/57) |
 | [4-Beyond-Classical-Search](http://aimacode.github.io/aima-javascript/4-Beyond-Classical-Search)                               | [In Progress](https://github.com/aimacode/aima-javascript/issues/58) |
 | [5-Adversarial-Search](http://aimacode.github.io/aima-javascript/5-Adversarial-Search)                                         | [In Progress](https://github.com/aimacode/aima-javascript/issues/72) |
 | [6-Constraint-Satisfaction-Problems](http://aimacode.github.io/aima-javascript/6-Constraint-Satisfaction-Problems)             | Partially implemented                                                |
