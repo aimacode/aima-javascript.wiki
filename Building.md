@@ -2,10 +2,12 @@
 
 To test locally, edit the html/js files and then either:
 
-1. Run a local webserver (`python -m SimpleHTTPServer 80` for python2, or `python -m http.server 80` for python3) and visit http://localhost:80/
-2. or visit the file using a file:/// URL
+1. Run a local webserver (`python -m SimpleHTTPServer 80` for python2, or `python -m http.server 80` for python3) and visit `http://localhost:80/`
+2. or visit the file using a `file:///` URL
 
 ## Deploying to gh-pages
+
+For now, gh-pages is updated automatically from the main branch. However, if we need to introduce a build step, this is what we were doing before:
 
 ### Prerequisites
 
