@@ -17,7 +17,7 @@ Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any q
 | [3-Solving-Problems-By-Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching)                   | [Mostly complete](https://github.com/aimacode/aima-javascript/issues/57) |
 | [4-Beyond-Classical-Search](http://aimacode.github.io/aima-javascript/4-Beyond-Classical-Search)                               | [Mostly complete](https://github.com/aimacode/aima-javascript/issues/58) |
 | [5-Adversarial-Search](http://aimacode.github.io/aima-javascript/5-Adversarial-Search)                                         | [In Progress](https://github.com/aimacode/aima-javascript/issues/72) |
-| [6-Constraint-Satisfaction-Problems](http://aimacode.github.io/aima-javascript/6-Constraint-Satisfaction-Problems)             | [In Progress](https://github.com/aimacode/aima-javascript/issues/88) |
+| [6-Constraint-Satisfaction-Problems](http://aimacode.github.io/aima-javascript/6-Constraint-Satisfaction-Problems)             | [Partially complete](https://github.com/aimacode/aima-javascript/issues/88) |
 | [7-Logical-Agents](http://aimacode.github.io/aima-javascript/7-Logical-Agents)                                                 | [In Progress](https://github.com/aimacode/aima-javascript/issues/65) |
 | [8-First-Order-Logic](http://aimacode.github.io/aima-javascript/8-First-Order-Logic)                                           | Not implemented                                                      |
 | [9-Inference-In-First-Order-Logic](http://aimacode.github.io/aima-javascript/9-Inference-In-First-Order-Logic)                 | Not implemented                                                      |
