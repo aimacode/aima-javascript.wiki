@@ -1,10 +1,9 @@
 Thanks for considering contributing to `aima-javascript`! We are building *visualizations* of the concepts, problems, and solutions described in AIMA. Whether you are an aspiring [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) student, or an independent contributor, here is a guide to how you can help:
 
 - First, read and understand the code to get a feel for how the existing visualizations have been implemented. Read the [Implementation guide](https://github.com/aimacode/aima-javascript/wiki/Implementation-guide).
-- Pick a chapter from the list below that's *not already being worked on*, and state your intent to work on it the [Division of work](https://github.com/aimacode/aima-javascript/issues/27) thread.
-- Alternatively, look at the [issues](https://github.com/aimacode/aima-javascript/issues) and pick one to work on.
-- Read the [Building](./Building) page for instructions on how to build and test your changes.
-- Please squash all commits into a single commit.
+- If you want a small amount of work to get started, look at the [issues](https://github.com/aimacode/aima-javascript/issues) and pick one to work on. The ones marked “bug” are good starting points.
+- If you want a large amount of work, pick a chapter from the list below that's *not already being worked on*, and state your intent to work on it the [Division of work](https://github.com/aimacode/aima-javascript/issues/27) thread.
+- Please squash all commits into a single commit before submitting the pull request.
 
 Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any questions.
 
