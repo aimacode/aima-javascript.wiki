@@ -31,7 +31,7 @@ Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any q
 | [18-Learning-From-Examples](http://aimacode.github.io/aima-javascript/18-Learning-From-Examples)                               | [Not implemented](https://github.com/aimacode/aima-javascript/issues/60) |
 | [19-Knowledge-In-Learning](http://aimacode.github.io/aima-javascript/19-Knowledge-In-Learning)                                 | [Not implemented](https://github.com/aimacode/aima-javascript/issues/68) |
 | [20-Learning-Probabilistic-Models](http://aimacode.github.io/aima-javascript/20-Learning-Probabilistic-Models)                 | Not implemented                                                      |
-| [21-Reinforcement-Learning](http://aimacode.github.io/aima-javascript/21-Reinforcement-Learning)                               | [In Progress](https://github.com/aimacode/aima-javascript/issues/62) |
+| [21-Reinforcement-Learning](http://aimacode.github.io/aima-javascript/21-Reinforcement-Learning)                               | [Partially completed](https://github.com/aimacode/aima-javascript/issues/62) |
 | [22-Natural-Language-Processing](http://aimacode.github.io/aima-javascript/22-Natural-Language-Processing)                     | [Not implemented](https://github.com/aimacode/aima-javascript/issues/103) |
 | [23-Natural-Language-For-Communication](http://aimacode.github.io/aima-javascript/23-Natural-Language-For-Communication)       | Not implemented                                                      |
 | [24-Perception](http://aimacode.github.io/aima-javascript/24-Perception)                                                       | Not implemented                                                      |
