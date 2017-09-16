@@ -12,7 +12,7 @@ Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any q
 | Chapter                                                                                                                        | Status                                                               |
 | :----------------------------------------------------------------------------------:                                           | :-------------------------:                                          |
 | [1-Introduction](http://aimacode.github.io/aima-javascript/1-Introduction/)                                                    |                                                                      |
-| [2-Intelligent-Agents](http://aimacode.github.io/aima-javascript/2-Intelligent-Agents)                                         | [Not implemented](https://github.com/aimacode/aima-javascript/issues/77) |
+| [2-Intelligent-Agents](http://aimacode.github.io/aima-javascript/2-Intelligent-Agents)                                         | [Partially complete](https://github.com/aimacode/aima-javascript/issues/77) |
 | [3-Solving-Problems-By-Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching)                   | [Mostly complete](https://github.com/aimacode/aima-javascript/issues/57) |
 | [4-Beyond-Classical-Search](http://aimacode.github.io/aima-javascript/4-Beyond-Classical-Search)                               | [Mostly complete](https://github.com/aimacode/aima-javascript/issues/58) |
 | [5-Adversarial-Search](http://aimacode.github.io/aima-javascript/5-Adversarial-Search)                                         | [Not implemented](https://github.com/aimacode/aima-javascript/issues/72) |
