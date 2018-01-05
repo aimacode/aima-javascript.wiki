@@ -5,7 +5,7 @@ Thanks for considering contributing to `aima-javascript`! We are building *visua
 - If you want a large amount of work, check the [Division of work](https://github.com/aimacode/aima-javascript/issues/27) thread. Pick something that's not already being worked on and post in that thread what you intend to work on.
 - Please squash all commits into a single commit before submitting the pull request.
 
-Feel free to contact me (Amit Patel) at redblobgames@gmail.com if you have any questions. I was the mentor for GSoC 2017. We do not know who will be the mentor for 2018, or even if AIMA-Javascript will be part of GSoC 2018.
+Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby), or email me (Amit Patel) at redblobgames@gmail.com. I was the mentor for GSoC 2017 (May–Sep). We do not know who will be the mentor for 2018, or if AIMA-Javascript will be part of GSoC 2018.
 
 ## Index of Chapters
 
