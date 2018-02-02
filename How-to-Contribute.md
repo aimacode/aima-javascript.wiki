@@ -1,4 +1,4 @@
-Thanks for considering contributing to `aima-javascript`! We are building *visualizations* of the concepts, problems, and solutions described in AIMA. Whether you are an aspiring [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) student, or an independent contributor, here is a guide to how you can help:
+Thanks for considering contributing to `aima-javascript`! In 2017 we are building *visualizations* of the concepts, problems, and solutions described in AIMA. (Nothing has been announced yet for 2018.) Whether you are an aspiring [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) student, or an independent contributor, here is a guide to how you can help:
 
 - First, read and understand the code to get a feel for how the existing visualizations have been implemented. Read the [Implementation guide](https://github.com/aimacode/aima-javascript/wiki/Implementation-guide).
 - If you want a small amount of work to get started, look at the [issues](https://github.com/aimacode/aima-javascript/issues) and pick one to work on. The ones marked “bug” are good starting points.
