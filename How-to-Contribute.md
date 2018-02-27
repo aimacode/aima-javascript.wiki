@@ -5,7 +5,7 @@ Thanks for considering contributing to `aima-javascript`! In 2017 and 2018 we ar
 - If you want a large amount of work, check the [Division of work](https://github.com/aimacode/aima-javascript/issues/27) thread. Pick something that's not already being worked on and post in that thread what you intend to work on.
 - Please squash all commits into a single commit before submitting the pull request.
 
-**If you are interested in GSoC then read [this](/wiki/GSOC-2018) instead!** Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel was the mentor for GSoC 2017 (May–Sep). Sam Goto is the mentor for GSoC 2018.
+**If you are interested in GSoC then read [this](GSOC-2018) instead!** Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel was the mentor for GSoC 2017 (May–Sep). Sam Goto is the mentor for GSoC 2018.
 
 ## Index of Chapters
 
