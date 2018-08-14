@@ -1,6 +1,4 @@
-See the work for the page I did here:
-
-[Chapter 5](http://aimacode.github.io/aima-javascript/5-Adversarial-Search/),
+See the work for the page I did here: [Chapter 5](http://aimacode.github.io/aima-javascript/5-Adversarial-Search/),
 [PR165](https://github.com/aimacode/aima-javascript/pull/165),
 [PR164](https://github.com/aimacode/aima-javascript/pull/164),
 [PR163](https://github.com/aimacode/aima-javascript/pull/163)
