@@ -4,6 +4,8 @@ Welcome to the aima-javascript wiki!
 1. [Current list of chapters being worked on](https://github.com/aimacode/aima-javascript/issues/27)
 1. [Implementation guide](./Implementation-guide)
 
+**If you are interested in Google Summer of Code** then read [the GSOC 2018 process](https://github.com/aimacode/aima-javascript/wiki/GSOC-2018) first. AIMA-javascript works differently from most other GSoC projects. You should *not* be contributing code right away, but instead you should create sample work on your own site.
+
 ## Chapter structure
 
 - Each chapter has a directory, e.g. `2-Intelligent-Agents/`
