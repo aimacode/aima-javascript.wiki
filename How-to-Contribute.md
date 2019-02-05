@@ -1,6 +1,6 @@
 Thanks for considering contributing to `aima-javascript`! We are building *visual explanations* of the concepts, problems, and solutions described in AIMA.
 
-**If you are interested in GSoC then read [this guide](GSOC-2018)**. Do not contribute code to the repository! AIMA-Javascript is *not like* other open source projects so our guidelines are different. Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel (redblobgames) was the mentor for GSoC 2017 (May–Sep). Sam Goto is the mentor for GSoC 2018 and 2019.
+**If you are interested in GSoC then read [this guide](GSOC-2018)**. The guide for GSoC 2019 will be similar to GSoC 2018. *Do not contribute code to the repository!* AIMA-Javascript is *not like* other open source projects so our guidelines are different. Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel (redblobgames) was the mentor for GSoC 2017. Sam Goto (samuelgoto) is the mentor for GSoC 2018 and 2019.
 
 If you are **not interested** in [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5674023002832896/), then here's how you can contribute:
 
