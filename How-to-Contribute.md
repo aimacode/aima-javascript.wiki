@@ -2,7 +2,7 @@ Thanks for considering contributing to `aima-javascript`! We are building *visua
 
 ## If you are not interested in GSoC
 
-First read [this guide](GSOC-2018)! The guide for GSoC 2019 will be similar to GSoC 2018. 
+First read [this guide](GSOC-2018)! The guide for GSoC 2019 will be similar to GSoC 2018, assuming Google accepts AIMA this year (we will find out February 26).
 
 *Do not contribute code to the repository!* AIMA-Javascript is *not like* most open source projects so our guidelines are different. Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel (redblobgames) was the mentor for GSoC 2017. Sam Goto (samuelgoto) is the mentor for GSoC 2018 and 2019.
 
