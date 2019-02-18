@@ -4,9 +4,9 @@ Welcome to the aima-javascript wiki!
 1. [Current list of chapters being worked on](https://github.com/aimacode/aima-javascript/issues/27)
 1. [Implementation guide](./Implementation-guide)
 
-**If you are interested in Google Summer of Code** then read [the GSOC 2018 process](https://github.com/aimacode/aima-javascript/wiki/GSOC-2018) first. AIMA-javascript works differently from most other GSoC projects. You should *not* be contributing code right away, but instead you should create sample work on your own site.
+**If you are interested in Google Summer of Code** then read [the GSOC 2019 process](https://docs.google.com/document/d/1gmJ_dObUvndAFPowP3Ah8MOhG1q4Um2CM4o2JMmznCc/) first. AIMA-javascript works differently from most other GSoC projects. You should *not* be contributing code right away, but instead you should start with a design doc (proposal), and then code a prototype on your own site.
 
-## Chapter structure
+## Chapter structure - 2016/2017
 
 - Each chapter has a directory, e.g. `2-Intelligent-Agents/`
 - Each directory has one `index.html` page that loads:
@@ -15,7 +15,8 @@ Welcome to the aima-javascript wiki!
   - `../styles.css` for global styles
   - the visualization libraries for that chapter (two.js, d3.js, etc.)
   - algorithms implemented for that chapter, in files named `xyz.js`
-  - visualizations implemented for that chapter, in files named `c_xyz.js` (this is the structure from 2017-2018 and may change in 2018)
+  - visualizations implemented for that chapter, in files named `c_xyz.js` 
+  - the chapter structure is still there for 2018–2019 but the filenames are different
 
 See [`2-Intelligent-Agents/index.html`](https://github.com/aimacode/aima-javascript/blob/master/2-Intelligent-Agents/index.html) for an example.
 
@@ -33,4 +34,3 @@ As of late 2017, most of the diagrams in this project were implemented during Go
 ## Notes for GSOC 2018
 
 https://github.com/aimacode/aima-javascript/wiki/GSOC-2018
-
