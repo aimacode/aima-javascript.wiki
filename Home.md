@@ -34,3 +34,7 @@ As of late 2017, most of the diagrams in this project were implemented during Go
 ## Notes for GSOC 2018
 
 https://github.com/aimacode/aima-javascript/wiki/GSOC-2018
+
+## Notes for GSOC 2019
+
+https://github.com/aimacode/aima-javascript/wiki/GSoC-2019
