@@ -4,7 +4,7 @@ Thanks for considering contributing to `aima-javascript`! We are building *visua
 
 First read [this guide for 2018](GSOC-2018). The guide for GSoC 2019 will be similar to GSoC 2018, assuming Google accepts AIMA this year. **Start with a project proposal** and implement one of the visualizations. We will find out Feb 26 whether AIMA is part of GSoC this year, and there will be a new guide available then.
 
-*Do not contribute code to the repository!* AIMA-Javascript is *not like* most open source projects so our guidelines are different. Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel (redblobgames) was the mentor for GSoC 2017. Sam Goto (samuelgoto) is the mentor for GSoC 2018 and 2019.
+*Do not contribute new chapters to the repository!* AIMA-Javascript is *not like* most open source projects so our guidelines are different. Come ask questions on the [gitter channel](https://gitter.im/aimacode/Lobby). Amit Patel (redblobgames) was the mentor for GSoC 2017. Sam Goto (samuelgoto) is the mentor for GSoC 2018 and 2019. Sam says [to contribute improvements to chapters 5 and 24 only](https://gitter.im/aimacode/Lobby?at=5d5d7de467969726f93da519) (from Aug 2019 to Mar 2020, Amit believes). If AIMA is part of GSoC 2020, Sam or another mentor will post updated instructions. In 2018 and 2019, the selection was primarily based on design docs and *not* on contributions.
 
 ## If you are not interested in GSoC
 
