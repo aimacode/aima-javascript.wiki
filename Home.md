@@ -27,14 +27,18 @@ There will also be visualizations that do not fit into the strict structure:
 - There may be concepts that do not correspond to a single algorithm.
 - There may be multiple web pages in a chapter.
 
-## Notes from GSOC 2017
+## Notes from GSoC 2017
 
 As of late 2017, most of the diagrams in this project were implemented during Google Summer of Code 2017. See the [list of diagrams implemented, future work, and advice for contributors](https://gist.github.com/Rishav159/9b33681a3029c7c930a7c60d4a2aee1e).
 
-## Notes for GSOC 2018
+## Notes for GSoC 2018
 
 https://github.com/aimacode/aima-javascript/wiki/GSOC-2018
 
-## Notes for GSOC 2019
+## Notes for GSoC 2019
 
 https://github.com/aimacode/aima-javascript/wiki/GSoC-2019
+
+## Notes for GSoC 2020
+
+aima-javascript is not part of GSoC in 2020
